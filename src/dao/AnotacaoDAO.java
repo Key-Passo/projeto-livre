@@ -1,142 +1,219 @@
 package dao;
+
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
-
-import model.Anotacao;
-import util.Conexao;
-
 import java.sql.ResultSet;
 import java.sql.Timestamp;
 import java.util.ArrayList;
 
+import model.Anotacao;
+import util.Conexao;
+
 public class AnotacaoDAO {
-	public void inserir(Anotacao anotacao) {
-	    
-	    String sql = "INSERT INTO anotacoes (titulo, texto) VALUES (?, ?)";
-	    
-	    try {
-	        Connection conexao = Conexao.conectar();
-	        
-	        PreparedStatement stmt = conexao.prepareStatement(sql);
-	        
-	        stmt.setString(1, anotacao.getTitulo());
-	        stmt.setString(2, anotacao.getTexto());
-	        
-	        stmt.executeUpdate();
-	        
-	        stmt.close();
-	        conexao.close();
-	        
-	        System.out.println("Anotação salva com sucesso!");
-	        
-	    } catch (SQLException e) {
-	        System.out.println("Erro ao inserir anotação:");
-	        e.printStackTrace();
-	    }
-	}
-	
-	public ArrayList<Anotacao> listar() {
 
-	    ArrayList<Anotacao> anotacoes = new ArrayList<>();
+    // CADASTRAR
+    public void inserir(Anotacao anotacao) {
 
-	    String sql = "SELECT * FROM anotacoes";
+        String sql = "INSERT INTO anotacoes (titulo, texto, categoria, favorito) VALUES (?, ?, ?, ?)";
 
-	    try {
-	        Connection conexao = Conexao.conectar();
+        try {
 
-	        PreparedStatement stmt = conexao.prepareStatement(sql);
+            Connection conexao = Conexao.conectar();
+            PreparedStatement stmt = conexao.prepareStatement(sql);
 
-	        ResultSet resultado = stmt.executeQuery();
+            stmt.setString(1, anotacao.getTitulo());
+            stmt.setString(2, anotacao.getTexto());
+            stmt.setString(3, anotacao.getCategoria());
+            stmt.setBoolean(4, anotacao.isFavorito());
 
-	        while (resultado.next()) {
+            stmt.executeUpdate();
 
-	            int id = resultado.getInt("id");
+            stmt.close();
+            conexao.close();
 
-	            String titulo = resultado.getString("titulo");
+            System.out.println("Anotação salva com sucesso!");
 
-	            String texto = resultado.getString("texto");
+        } catch (SQLException e) {
 
-	            Timestamp data = resultado.getTimestamp("data_criacao");
+            System.out.println("Erro ao inserir anotação:");
+            e.printStackTrace();
 
-	            Anotacao anotacao = new Anotacao(
-	                id,
-	                titulo,
-	                texto,
-	                data.toLocalDateTime()
-	            );
+        }
+    }
 
-	            anotacoes.add(anotacao);
-	        }
+    // LISTAR
+    public ArrayList<Anotacao> listar() {
 
-	        resultado.close();
-	        stmt.close();
-	        conexao.close();
+        ArrayList<Anotacao> anotacoes = new ArrayList<>();
 
-	    } catch (SQLException e) {
-	        System.out.println("Erro ao listar anotações:");
-	        e.printStackTrace();
-	    }
+        String sql = "SELECT * FROM anotacoes";
 
-	    return anotacoes;
-	}
-	
-	public void atualizar(Anotacao anotacao) {
+        try {
 
-	    String sql = "UPDATE anotacoes SET titulo = ?, texto = ? WHERE id = ?";
+            Connection conexao = Conexao.conectar();
+            PreparedStatement stmt = conexao.prepareStatement(sql);
 
-	    try {
-	        Connection conexao = Conexao.conectar();
+            ResultSet resultado = stmt.executeQuery();
 
-	        PreparedStatement stmt = conexao.prepareStatement(sql);
+            while (resultado.next()) {
 
-	        stmt.setString(1, anotacao.getTitulo());
-	        stmt.setString(2, anotacao.getTexto());
-	        stmt.setInt(3, anotacao.getId());
+                int id = resultado.getInt("id");
+                String titulo = resultado.getString("titulo");
+                String texto = resultado.getString("texto");
+                Timestamp data = resultado.getTimestamp("data_criacao");
+                String categoria = resultado.getString("categoria");
+                boolean favorito = resultado.getBoolean("favorito");
 
-	        int linhasAlteradas = stmt.executeUpdate();
+                Anotacao anotacao = new Anotacao(
+                    id,
+                    titulo,
+                    texto,
+                    data.toLocalDateTime(),
+                    categoria,
+                    favorito
+                );
 
-	        if (linhasAlteradas > 0) {
-	            System.out.println("Anotação atualizada com sucesso!");
-	        } else {
-	            System.out.println("Nenhuma anotação encontrada com esse ID.");
-	        }
+                anotacoes.add(anotacao);
+            }
 
-	        stmt.close();
-	        conexao.close();
+            resultado.close();
+            stmt.close();
+            conexao.close();
 
-	    } catch (SQLException e) {
-	        System.out.println("Erro ao atualizar anotação:");
-	        e.printStackTrace();
-	    }
-	}
-	
-	public void excluir(int id) {
+        } catch (SQLException e) {
 
-	    String sql = "DELETE FROM anotacoes WHERE id = ?";
+            System.out.println("Erro ao listar anotações:");
+            e.printStackTrace();
 
-	    try {
-	        Connection conexao = Conexao.conectar();
+        }
 
-	        PreparedStatement stmt = conexao.prepareStatement(sql);
+        return anotacoes;
+    }
 
-	        stmt.setInt(1, id);
+    // ATUALIZAR
+    public void atualizar(Anotacao anotacao) {
 
-	        int linhasAlteradas = stmt.executeUpdate();
+        String sql = "UPDATE anotacoes SET titulo = ?, texto = ?, categoria = ?, favorito = ? WHERE id = ?";
 
-	        if (linhasAlteradas > 0) {
-	            System.out.println("Anotação excluída com sucesso!");
-	        } else {
-	            System.out.println("Nenhuma anotação encontrada com esse ID.");
-	        }
+        try {
 
-	        stmt.close();
-	        conexao.close();
+            Connection conexao = Conexao.conectar();
+            PreparedStatement stmt = conexao.prepareStatement(sql);
 
-	    } catch (SQLException e) {
-	        System.out.println("Erro ao excluir anotação:");
-	        e.printStackTrace();
-	    }
-	}
+            stmt.setString(1, anotacao.getTitulo());
+            stmt.setString(2, anotacao.getTexto());
+            stmt.setString(3, anotacao.getCategoria());
+            stmt.setBoolean(4, anotacao.isFavorito());
+            stmt.setInt(5, anotacao.getId());
+
+            int linhasAlteradas = stmt.executeUpdate();
+
+            if (linhasAlteradas > 0) {
+
+                System.out.println("Anotação atualizada com sucesso!");
+
+            } else {
+
+                System.out.println("Nenhuma anotação encontrada com esse ID.");
+
+            }
+
+            stmt.close();
+            conexao.close();
+
+        } catch (SQLException e) {
+
+            System.out.println("Erro ao atualizar anotação:");
+            e.printStackTrace();
+
+        }
+    }
+
+    // EXCLUIR
+    public void excluir(int id) {
+
+        String sql = "DELETE FROM anotacoes WHERE id = ?";
+
+        try {
+
+            Connection conexao = Conexao.conectar();
+            PreparedStatement stmt = conexao.prepareStatement(sql);
+
+            stmt.setInt(1, id);
+
+            int linhasAlteradas = stmt.executeUpdate();
+
+            if (linhasAlteradas > 0) {
+
+                System.out.println("Anotação excluída com sucesso!");
+
+            } else {
+
+                System.out.println("Nenhuma anotação encontrada com esse ID.");
+
+            }
+
+            stmt.close();
+            conexao.close();
+
+        } catch (SQLException e) {
+
+            System.out.println("Erro ao excluir anotação:");
+            e.printStackTrace();
+
+        }
+    }
+    
+ // BUSCAR POR TÍTULO
+    public ArrayList<Anotacao> buscarPorTitulo(String titulo) {
+
+        ArrayList<Anotacao> anotacoes = new ArrayList<>();
+
+        String sql = "SELECT * FROM anotacoes WHERE titulo LIKE ?";
+
+        try {
+
+            Connection conexao = Conexao.conectar();
+            PreparedStatement stmt = conexao.prepareStatement(sql);
+
+            stmt.setString(1, "%" + titulo + "%");
+
+            ResultSet resultado = stmt.executeQuery();
+
+            while (resultado.next()) {
+
+                int id = resultado.getInt("id");
+                String tituloAnotacao = resultado.getString("titulo");
+                String texto = resultado.getString("texto");
+                Timestamp data = resultado.getTimestamp("data_criacao");
+                String categoria = resultado.getString("categoria");
+                boolean favorito = resultado.getBoolean("favorito");
+
+                Anotacao anotacao = new Anotacao(
+                    id,
+                    tituloAnotacao,
+                    texto,
+                    data.toLocalDateTime(),
+                    categoria,
+                    favorito
+                );
+
+                anotacoes.add(anotacao);
+            }
+
+            resultado.close();
+            stmt.close();
+            conexao.close();
+
+        } catch (SQLException e) {
+
+            System.out.println("Erro ao buscar anotação:");
+            e.printStackTrace();
+
+        }
+
+        return anotacoes;
+    }
 
 }

@@ -10,14 +10,17 @@ public class TesteAtualizarAnotacao {
     public static void main(String[] args) {
 
         Anotacao anotacao = new Anotacao(
-            2,
-        	"MySQL - Conteúdo atualizado",
-        	"Revisar SELECT, INSERT, UPDATE e DELETE.",
-            LocalDateTime.now()
+            3,
+            "Estudar Java - Atualizado",
+            "Revisar classes, objetos e banco de dados.",
+            LocalDateTime.now(),
+            "Pessoal",
+            false
         );
 
         AnotacaoDAO dao = new AnotacaoDAO();
 
         dao.atualizar(anotacao);
+
     }
 }
