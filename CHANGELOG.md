@@ -58,3 +58,30 @@ Foram criadas classes de teste para verificar as quatro operações CRUD. Todas 
 
 \- Integração da interface com o banco de dados.
 
+## 30/11/2026 — Implementação de categorias, favoritos e pesquisa
+
+### Melhorias na classe Anotacao
+- Inclusão do atributo `categoria`.
+- Inclusão do atributo `favorito`.
+- Atualização dos construtores, getters e setters.
+
+### Melhorias no AnotacaoDAO
+- Atualização do cadastro para salvar categorias e favoritos.
+- Atualização da listagem para recuperar os novos atributos.
+- Atualização da edição para modificar categorias e favoritos.
+- Implementação do método `buscarPorTitulo()` para pesquisar anotações pelo título.
+
+### Testes realizados
+- Cadastro de anotação com categoria e favorito.
+- Listagem das anotações com os novos atributos.
+- Atualização da categoria e do status de favorito.
+- Pesquisa de anotações pelo título.
+
+Todas as funcionalidades implementadas foram executadas e testadas com sucesso.
+
+### Próximas etapas
+- Desenvolvimento da interface gráfica utilizando Java Swing.
+- Criação da tela principal.
+- Implementação das telas de cadastro e edição.
+- Integração da interface gráfica com o banco de dados.
+
