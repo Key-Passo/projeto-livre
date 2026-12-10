@@ -4,13 +4,35 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
+import config.ConfiguracaoInicial;
+
 public class Conexao {
 
-    private static final String URL = "jdbc:mysql://localhost:3306/keypasso";
-    private static final String USUARIO = "root";
-    private static final String SENHA = "toor";
+    public static Connection conectarServidor(
+            ConfiguracaoInicial config) throws SQLException {
 
-    public static Connection conectar() throws SQLException {
-        return DriverManager.getConnection(URL, USUARIO, SENHA);
+        String url = "jdbc:mysql://" 
+                + config.getEndereco()
+                + ":" + config.getPorta() + "/";
+
+        return DriverManager.getConnection(
+                url,
+                config.getUsuario(),
+                config.getSenha()
+        );
+    }
+
+    public static Connection conectar(
+            ConfiguracaoInicial config) throws SQLException {
+
+        String url = "jdbc:mysql://"
+                + config.getEndereco()
+                + ":" + config.getPorta() + "/keypasso";
+
+        return DriverManager.getConnection(
+                url,
+                config.getUsuario(),
+                config.getSenha()
+        );
     }
 }
