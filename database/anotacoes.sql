@@ -1,9 +1,14 @@
-CREATE DATABASE IF NOT EXISTS keypasso;
+CREATE DATABASE IF NOT EXISTS keypasso
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
 USE keypasso;
 
 CREATE TABLE IF NOT EXISTS anotacoes (
     id INT AUTO_INCREMENT PRIMARY KEY,
     titulo VARCHAR(100) NOT NULL,
     texto TEXT,
-    data_criacao DATETIME DEFAULT CURRENT_TIMESTAMP
+    data_criacao DATETIME DEFAULT CURRENT_TIMESTAMP,
+    categoria VARCHAR(50) DEFAULT 'Outros',
+    favorito TINYINT(1) DEFAULT 0
 );
