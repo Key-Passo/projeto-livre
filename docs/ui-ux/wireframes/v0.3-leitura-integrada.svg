@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect x="0" y="0" width="1200" height="760" rx="0" fill="#f2f2f2" stroke="none" stroke-width="1.3"/>
+<text x="24" y="30" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#333" text-anchor="start">V0.3 — Wireframe de leitura integrada</text>
+<text x="24" y="51" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#333" text-anchor="start">Baixa fidelidade · reconstrução retrospectiva · cartões e painel de leitura</text>
+<rect x="20" y="68" width="1160" height="670" rx="3" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<rect x="20" y="68" width="1160" height="34" rx="3" fill="#e6e6e6" stroke="#777" stroke-width="1.3"/>
+<text x="36" y="90" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#333" text-anchor="start">KeyPasso — Agenda de Anotações</text>
+<text x="1146" y="90" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#333" text-anchor="middle">×</text>
+<rect x="20" y="102" width="1160" height="60" rx="0" fill="#f8f8f8" stroke="#777" stroke-width="1.3"/>
+<rect x="42" y="118" width="30" height="30" rx="0" fill="#e1e1e1" stroke="#777" stroke-width="1.3"/>
+<line x1="42" y1="118" x2="72" y2="148" stroke="#aaa" stroke-width="1"/>
+<line x1="72" y1="118" x2="42" y2="148" stroke="#aaa" stroke-width="1"/>
+<text x="84" y="138" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#333" text-anchor="start">KeyPasso  |  Anotações</text>
+<rect x="1050" y="114" width="106" height="36" rx="3" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<text x="1103.0" y="137.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Voltar</text>
+<text x="46" y="207" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#333" text-anchor="start">Minhas notas</text>
+<rect x="994" y="178" width="160" height="40" rx="3" fill="#dedede" stroke="#777" stroke-width="1.3"/>
+<text x="1074.0" y="203.0" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#333" text-anchor="middle">+ Nova nota</text>
+<rect x="46" y="230" width="1108" height="42" rx="3" fill="#fafafa" stroke="#777" stroke-width="1.3"/>
+<text x="61" y="256" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#333" text-anchor="start">Pesquisar anotações…</text>
+<text x="1138" y="256" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#333" text-anchor="end">Ctrl K</text>
+<rect x="46" y="287" width="66" height="32" rx="3" fill="#dedede" stroke="#777" stroke-width="1.3"/>
+<text x="79.0" y="308.0" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#333" text-anchor="middle">Todas</text>
+<rect x="121" y="287" width="90" height="32" rx="3" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<text x="166.0" y="308.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Favoritas</text>
+<rect x="220" y="287" width="80" height="32" rx="3" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<text x="260.0" y="308.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Estudos</text>
+<rect x="309" y="287" width="80" height="32" rx="3" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<text x="349.0" y="308.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Pessoal</text>
+<rect x="398" y="287" width="84" height="32" rx="3" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<text x="440.0" y="308.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Projetos</text>
+<rect x="46" y="334" width="610" height="118" rx="3" fill="#fafafa" stroke="#777" stroke-width="1.3"/>
+<text x="60" y="358" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#333" text-anchor="start">CATEGORIA</text>
+<text x="642" y="358" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#333" text-anchor="end">☆  ···</text>
+<text x="60" y="387" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#333" text-anchor="start">Título da anotação</text>
+<rect x="60" y="403" width="384.3" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<rect x="60" y="418" width="262.3" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<text x="60" y="437" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#333" text-anchor="start">Anotação</text>
+<text x="642" y="437" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#333" text-anchor="end">Editar</text>
+<rect x="46" y="462" width="610" height="118" rx="3" fill="#fafafa" stroke="#777" stroke-width="1.3"/>
+<text x="60" y="486" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#333" text-anchor="start">CATEGORIA</text>
+<text x="642" y="486" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#333" text-anchor="end">☆  ···</text>
+<text x="60" y="515" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#333" text-anchor="start">Título da anotação</text>
+<rect x="60" y="531" width="384.3" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<rect x="60" y="546" width="262.3" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<text x="60" y="565" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#333" text-anchor="start">Anotação</text>
+<text x="642" y="565" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#333" text-anchor="end">Editar</text>
+<rect x="46" y="590" width="610" height="118" rx="3" fill="#fafafa" stroke="#777" stroke-width="1.3"/>
+<text x="60" y="614" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#333" text-anchor="start">CATEGORIA</text>
+<text x="642" y="614" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#333" text-anchor="end">☆  ···</text>
+<text x="60" y="643" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#333" text-anchor="start">Título da anotação</text>
+<rect x="60" y="659" width="384.3" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<rect x="60" y="674" width="262.3" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<text x="60" y="693" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#333" text-anchor="start">Anotação</text>
+<text x="642" y="693" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#333" text-anchor="end">Editar</text>
+<rect x="674" y="334" width="480" height="374" rx="3" fill="#f8f8f8" stroke="#777" stroke-width="1.3"/>
+<text x="694" y="366" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#333" text-anchor="start">CATEGORIA</text>
+<text x="694" y="404" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#333" text-anchor="start">Título da anotação</text>
+<text x="694" y="429" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#333" text-anchor="start">Data de criação</text>
+<line x1="694" y1="446" x2="1134" y2="446" stroke="#aaa" stroke-width="1"/>
+<rect x="694" y="466" width="385" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<rect x="694" y="489" width="414" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<rect x="694" y="512" width="350" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<rect x="694" y="535" width="410" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<rect x="694" y="558" width="262" height="7" rx="2" fill="#d7d7d7" stroke="none" stroke-width="1.3"/>
+<rect x="694" y="645" width="122" height="38" rx="3" fill="#dedede" stroke="#777" stroke-width="1.3"/>
+<text x="755.0" y="669.0" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#333" text-anchor="middle">Editar</text>
+<rect x="832" y="645" width="122" height="38" rx="3" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<text x="893.0" y="669.0" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#333" text-anchor="middle">Excluir</text>
+</svg>
