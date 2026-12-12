@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect x="0" y="0" width="1200" height="760" rx="0" fill="#f1f3f6" stroke="none"/>
+<text x="24" y="28" fill="#172436" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">V0.1 — Primeira proposta</text>
+<text x="24" y="49" fill="#536378" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Interface escura com operações CRUD · reconstrução retrospectiva</text>
+<rect x="20" y="66" width="1160" height="672" rx="8" fill="#0d1117" stroke="#3b4858"/>
+<rect x="20" y="66" width="1160" height="32" rx="5" fill="#e6e9ee" stroke="none"/>
+<text x="36" y="87" fill="#172436" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">KeyPasso — Agenda de Anotações</text>
+<text x="1148" y="87" fill="#172436" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle">×</text>
+<rect x="20" y="98" width="1160" height="58" rx="0" fill="#151b24" stroke="none"/>
+<text x="42" y="135" fill="#ffe600" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">◉</text>
+<text x="76" y="135" fill="#0088ff" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">KeyPasso</text>
+<text x="193" y="134" fill="#9fb0c6" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">|  Anotações</text>
+<rect x="1050" y="106" width="108" height="42" rx="7" fill="#151b24" stroke="#293544"/>
+<text x="1104.0" y="132" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">‹ Voltar</text>
+<text x="46" y="195" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">Agenda de anotações</text>
+<rect x="46" y="213" width="1108" height="43" rx="8" fill="#151b24" stroke="#293544"/>
+<text x="61" y="240" fill="#9fb0c6" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">⌕  Pesquisar anotações...</text>
+<rect x="46" y="271" width="1108" height="272" rx="8" fill="#151b24" stroke="#293544"/>
+<rect x="46" y="271" width="1108" height="39" rx="5" fill="#202a38" stroke="#293544"/>
+<text x="61" y="296" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">ID</text>
+<text x="140" y="296" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Título</text>
+<text x="455" y="296" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Categoria</text>
+<text x="725" y="296" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Data de criação</text>
+<text x="1055" y="296" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Favorito</text>
+<rect x="47" y="310" width="1106" height="50" rx="0" fill="#0c264b" stroke="none"/>
+<text x="61" y="340" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">1</text>
+<text x="140" y="340" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Revisão de POO</text>
+<text x="455" y="340" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Estudos</text>
+<text x="725" y="340" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">10/12/2026</text>
+<text x="1055" y="340" fill="#ffe600" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">★</text>
+<path d="M47 360H1153V360" fill="none" stroke="#293544"/>
+<rect x="47" y="360" width="1106" height="50" rx="0" fill="#151b24" stroke="none"/>
+<text x="61" y="390" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">2</text>
+<text x="140" y="390" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Lista de tarefas</text>
+<text x="455" y="390" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Pessoal</text>
+<text x="725" y="390" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">10/12/2026</text>
+<text x="1055" y="390" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">☆</text>
+<path d="M47 410H1153V410" fill="none" stroke="#293544"/>
+<rect x="47" y="410" width="1106" height="50" rx="0" fill="#151b24" stroke="none"/>
+<text x="61" y="440" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">3</text>
+<text x="140" y="440" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Ideias para o projeto</text>
+<text x="455" y="440" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Projetos</text>
+<text x="725" y="440" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">11/12/2026</text>
+<text x="1055" y="440" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">☆</text>
+<path d="M47 460H1153V460" fill="none" stroke="#293544"/>
+<rect x="46" y="566" width="165" height="42" rx="7" fill="#0868c4" stroke="none"/>
+<text x="128.5" y="592" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Nova anotação</text>
+<rect x="228" y="566" width="165" height="42" rx="7" fill="#151b24" stroke="#293544"/>
+<text x="310.5" y="592" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Visualizar</text>
+<rect x="410" y="566" width="165" height="42" rx="7" fill="#151b24" stroke="#293544"/>
+<text x="492.5" y="592" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Editar</text>
+<rect x="592" y="566" width="165" height="42" rx="7" fill="#151b24" stroke="#293544"/>
+<text x="674.5" y="592" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Excluir</text>
+<rect x="774" y="566" width="165" height="42" rx="7" fill="#151b24" stroke="#293544"/>
+<text x="856.5" y="592" fill="#f0f4fa" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Atualizar</text>
+<text x="46" y="655" fill="#9fb0c6" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">3 anotações cadastradas</text>
+</svg>
